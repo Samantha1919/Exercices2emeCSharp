@@ -1,0 +1,36 @@
+﻿# Dossiers générés par Visual Studio
+.vs/
+bin/
+obj/
+Debug/
+Release/
+
+# Fichiers temporaires
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Fichiers de build
+*.dll
+*.exe
+*.pdb
+
+# Cache NuGet
+packages/
+.nuget/
+
+# Fichiers système
+Thumbs.db
+.DS_Store
+
+# Rider / ReSharper
+.idea/
+*.ReSharper*
+_ReSharper*/
+
+# Visual Studio Code
+.vscode/
